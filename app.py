@@ -4,7 +4,7 @@ import google.generativeai as genai
 
 # Mengambil API Key secara aman dari pengaturan Streamlit Secrets
 genai.configure(api_key=st.secrets["GEMINI_API_KEY"])
-model = genai.GenerativeModel("gemini-2.5-flash")
+model = genai.GenerativeModel("gemini-3.5-flash")
 
 st.set_page_config(page_title="Analis Saham AI", page_icon="📈")
 st.title("📈 Analis Laporan Keuangan AI")
